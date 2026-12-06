@@ -17,6 +17,8 @@
 
 ### 🔐 Steam Auto Guard
 
+![Steam Auto Guard](previews/steam-auto-guard.png)
+
 Инструмент для автоматизации работы со Steam Guard.
 
 Возможности:
@@ -31,6 +33,8 @@
 ---
 
 ### 🎁 Auto Gifts
+
+![Auto Gifts](previews/auto-gifts.png)
 
 Плагин для автоматизации работы с подарками и Telegram Stars.
 
@@ -47,6 +51,8 @@
 
 ### 🧾 Order Receipt
 
+![Order Receipt](previews/order-receipt.png)
+
 Дополнение для работы с информацией о заказах FunPay.
 
 **Назначение:** дополнительные инструменты для удобной работы с заказами и информацией о покупках.
@@ -58,6 +64,8 @@
 ---
 
 ### 📊 Status Plugin
+
+![Status Plugin](previews/status-plugin.png)
 
 Дополнение для отображения и контроля статусов.
 
