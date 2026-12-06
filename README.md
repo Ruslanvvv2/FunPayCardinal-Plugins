@@ -169,3 +169,11 @@ FunPay Cardinal Plugins не является официальным проек�
 ---
 
 **FunPay Cardinal Plugins — больше возможностей для твоего магазина.**
+
+---
+
+## 📘 Руководство FunPay Cardinal
+
+Инструкции по установке, настройке, плагинам и решению ошибок:
+
+👉 https://github.com/Ruslanvvv2/FunPayCardinal-Guide
