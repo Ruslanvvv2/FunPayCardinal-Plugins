@@ -7,7 +7,7 @@
 
 Наша цель — создать удобную библиотеку расширений для FunPay Cardinal, в которой каждый пользователь сможет найти подходящие инструменты для своего магазина.
 
-🌐 **Telegram:** https://t.me/pluginscardinals
+🌐 **Telegram:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
@@ -28,7 +28,7 @@
 
 **Тип:** Платный плагин.
 
-🛒 **Покупка и подробности:** https://t.me/pluginscardinals
+🛒 **Покупка и подробности:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
@@ -45,7 +45,7 @@
 
 **Тип:** Плагин доступен для получения. Условия и подробности можно уточнить в Telegram.
 
-🛒 **Получить плагин:** https://t.me/pluginscardinals
+🛒 **Получить плагин:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
@@ -59,7 +59,7 @@
 
 **Тип:** Условия получения уточняются.
 
-🛒 **Покупка и подробности:** https://t.me/pluginscardinals
+🛒 **Покупка и подробности:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
@@ -73,7 +73,7 @@
 
 **Тип:** Условия получения уточняются.
 
-🛒 **Покупка и подробности:** https://t.me/pluginscardinals
+🛒 **Покупка и подробности:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
@@ -83,25 +83,17 @@
 
 Инструменты для автоматизации повседневных действий, обработки заказов и управления магазином.
 
----
-
 ### 🔐 Steam
 
 Плагины для работы со Steam, Steam Guard и игровыми аккаунтами.
-
----
 
 ### 📊 Статистика и мониторинг
 
 Инструменты для отслеживания показателей магазина, проверки видимости предложений и получения уведомлений.
 
----
-
 ### 📩 Telegram
 
 Дополнения для уведомлений, взаимодействия с покупателями и интеграции с Telegram.
-
----
 
 ### 🛠️ Дополнительные инструменты
 
@@ -124,14 +116,13 @@
 
 **Есть идея, но нет готового технического задания?** Поможем разобраться с задачей и подобрать подходящее решение.
 
-🛠️ **Заказать разработку или посмотреть доступных ботов:** https://t.me/pluginscardinals
+🛠️ **Заказать разработку или посмотреть доступных ботов:** [@pluginscardinals](https://t.me/pluginscardinals)
 
 ---
 
 ## 📋 Информация о плагинах
 
 Для каждого дополнения по возможности указываются:
-
 - Название и версия.
 - Описание возможностей.
 - Автор или первоначальный разработчик.
@@ -160,9 +151,7 @@ FunPay Cardinal Plugins не является официальным проек�
 
 Хотите приобрести плагин, заказать разработку, предложить свой проект, сообщить об ошибке или обсудить сотрудничество?
 
-Пишите в Telegram:
-
-👉 https://t.me/pluginscardinals
+Пишите в Telegram: [@pluginscardinals](https://t.me/pluginscardinals)
 
 Здесь будут появляться новые плагины, боты, обновления и полезные инструменты для сообщества FunPay Cardinal.
 
@@ -170,10 +159,9 @@ FunPay Cardinal Plugins не является официальным проек�
 
 **FunPay Cardinal Plugins — больше возможностей для твоего магазина.**
 
----
+## 🔗 Другие проекты
 
-## 📘 Руководство FunPay Cardinal
-
-Инструкции по установке, настройке, плагинам и решению ошибок:
-
-👉 https://github.com/Ruslanvvv2/FunPayCardinal-Guide
+- [Python & Telegram Portfolio](https://github.com/Ruslanvvv2/Python-Telegram-Portfolio) — портфолио и направления разработки.
+- [Awesome Telegram Bots & Tools](https://github.com/Ruslanvvv2/awesome-telegram-bots) — каталог Telegram-ботов и ресурсов разработчика.
+- [FunPay Cardinal Guide](https://github.com/Ruslanvvv2/FunPayCardinal-Guide) — независимый справочник по установке и настройке.
+- [GitHub Profile](https://github.com/Ruslanvvv2) — все проекты.
