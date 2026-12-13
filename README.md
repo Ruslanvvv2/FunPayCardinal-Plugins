@@ -11,6 +11,19 @@
 
 ---
 
+## 📚 Установка и помощь
+
+Нужна помощь с установкой FunPay Cardinal или дополнительных плагинов? Используйте наш независимый справочник:
+
+- [Установка FunPay Cardinal на Windows](https://github.com/Ruslanvvv2/FunPayCardinal-Guide/blob/main/installation-windows.md)
+- [Установка FunPay Cardinal на Ubuntu](https://github.com/Ruslanvvv2/FunPayCardinal-Guide/blob/main/installation-ubuntu.md)
+- [Установка и проверка плагинов](https://github.com/Ruslanvvv2/FunPayCardinal-Guide/blob/main/plugins.md)
+- [Решение распространённых ошибок](https://github.com/Ruslanvvv2/FunPayCardinal-Guide/blob/main/troubleshooting.md)
+
+[Открыть полный FunPay Cardinal Guide](https://github.com/Ruslanvvv2/FunPayCardinal-Guide)
+
+---
+
 ## 📦 Каталог плагинов
 
 В каталоге представлены плагины и дополнения для FunPay Cardinal.
