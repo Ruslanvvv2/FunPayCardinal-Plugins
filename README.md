@@ -9,6 +9,8 @@
 
 🌐 **Telegram:** [@pluginscardinals](https://t.me/pluginscardinals)
 
+📋 **[История обновлений (Changelog)](CHANGELOG.md)** — изменения каталога и подтверждённые релизы плагинов.
+
 ---
 
 ## 📚 Установка и помощь
